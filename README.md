@@ -54,6 +54,16 @@ Bagfy is a full-featured E-commerce platform designed to provide a seamless onli
 - **Database**: MongoDB
 - **Payment Integration**: Razorpay
 
+## Screen Shots
+![screencapture-localhost-3000-shop-2025-02-27-10_59_27](https://github.com/user-attachments/assets/a4856d32-6505-4266-a052-fd2a66a7ab01)
+![screencapture-localhost-3000-product-details-66bedc33b3297a7687d467a8-2025-02-27-10_59_48](https://github.com/user-attachments/assets/d620b72f-d998-4391-86b5-1caf40705be9)
+![screencapture-localhost-3000-admin-dashboard-2025-02-27-11_01_18](https://github.com/user-attachments/assets/eb0e4362-0e15-4050-923d-6df2362823ba)
+![screencapture-localhost-3000-admin-customers-2025-02-27-11_01_29](https://github.com/user-attachments/assets/1725a34a-9367-4e74-9f0e-e9e078b26e14)
+![screencapture-localhost-3000-admin-orders-2025-02-27-11_02_15](https://github.com/user-attachments/assets/3a325799-e4e8-4b3e-ae2f-d8612986a41f)
+![screencapture-localhost-3000-2025-02-27-10_58_06](https://github.com/user-attachments/assets/277b19e1-a3ff-49b2-9896-9b8e5aa5fc43)
+
+
+
 ## Installation
 
 1. Clone the repository:
